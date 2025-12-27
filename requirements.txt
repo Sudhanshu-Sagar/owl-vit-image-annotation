@@ -1,0 +1,8 @@
+torch
+transformers
+streamlit
+opencv-python
+pillow
+matplotlib
+numpy
+pandas
